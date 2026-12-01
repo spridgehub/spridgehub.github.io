@@ -27,9 +27,6 @@ const GROUPS = [
   { id: 'pension', title: 'Pension Planner', gloss: 'Retirement income desk: annuities, drawdown and 125 years of backtests', items: [
     { name: 'Pension Planner', desc: 'Money', url: 'https://spridgehub.github.io/pension-planner/', repo: 'spridgehub/pension-planner', code: 'https://github.com/spridgehub/pension-planner' },
   ] },
-  { id: 'gated', title: 'Gated', gloss: 'UK analogue supercars tracked from the live adverts: prices, moves and view momentum, shared with friends', items: [
-    { name: 'Gated', desc: 'Cars', url: 'https://spridgehub.github.io/gated/', repo: 'spridgehub/gated', code: 'https://github.com/spridgehub/gated' },
-  ] },
   { id: 'gev', title: "God's Eye View", gloss: 'A plain-English guide to the open source live 3D globe of flights, ships, satellites and weather', items: [
     { name: "God's Eye View guide", desc: 'Guide', url: 'https://spridgehub.github.io/gods-eye-view-guide/', repo: 'spridgehub/gods-eye-view-guide', code: 'https://github.com/bilawalsidhu/gods-eye-view' },
   ] },
