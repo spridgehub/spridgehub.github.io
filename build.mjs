@@ -30,6 +30,9 @@ const GROUPS = [
   { id: 'gev', title: "God's Eye View", gloss: 'A plain-English guide to the open source live 3D globe of flights, ships, satellites and weather', items: [
     { name: "God's Eye View guide", desc: 'Guide', url: 'https://spridgehub.github.io/gods-eye-view-guide/', repo: 'spridgehub/gods-eye-view-guide', code: 'https://github.com/bilawalsidhu/gods-eye-view' },
   ] },
+  { id: 'gated', title: 'Marqit', gloss: 'Private car tracker and garage. Sign in with your Marqit login', items: [
+    { name: 'Marqit (Gated)', desc: 'Cars · invite only', url: 'https://spridgehub.github.io/marqit/', repo: 'spridgehub/gated', private: true },
+  ] },
   { id: 'plates', title: 'Plates', gloss: 'Training plates and food log', items: [
     { name: 'Plates', desc: 'Fitness', url: 'https://spridgehub.github.io/plates/', repo: 'spridgehub/plates', code: 'https://github.com/spridgehub/plates' },
   ] },  // private: the repo is private and the app itself only runs on the tailnet, so the public tile links to the
